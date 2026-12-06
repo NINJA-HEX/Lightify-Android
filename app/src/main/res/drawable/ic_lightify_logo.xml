@@ -1,0 +1,23 @@
+package com.ninjahex.lightify.model
+
+data class Track(
+    val id: String,
+    val title: String,
+    val artist: String,
+    val genre: String = "",
+    val source: String = "supabase", // "supabase" or "audius" or "youtube"
+    val streamUrl: String = "",
+    val audioPath: String? = null,
+    val coverUrl: String? = null,
+    val coverPath: String? = null,
+    val releaseDate: String = "",
+    val ytVideoId: String? = null
+)
+
+data class UserSession(
+    val accessToken: String,
+    val userId: String,
+    val email: String,
+    val isAdmin: Boolean = false
+)
+
